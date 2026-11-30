@@ -56,27 +56,14 @@ Through this experience, I developed valuable technical and professional skills:
 
 ## Event Gallery
 
-Event photographs and memorable moments will be added here.
+![Event Gallery]
 
-### Group Photo
-
-<!-- Add your group photo here -->
-
-### Robotics Exploration
-
-<!-- Add robotics session photos here -->
-
-### Event Moments
-
-<!-- Add other event photos here -->
 
 ## Event Designs
 
 Creative materials designed for this event:
 
-- Event Banner
-- Participation Certificates
-- Commemorative Crests
+![Event-Designs(Banner,Crest)]
 
 ## Acknowledgement
 
