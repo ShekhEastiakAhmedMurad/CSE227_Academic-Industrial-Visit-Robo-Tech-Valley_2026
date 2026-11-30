@@ -54,17 +54,6 @@ Through this experience, I developed valuable technical and professional skills:
 - Creative Design and AI-Assisted Work
 - Practical Understanding of Robotics and Automation
 
-## Event Gallery
-
-![Event Gallery]
-
-
-## Event Designs
-
-Creative materials designed for this event:
-
-![Event-Designs(Banner,Crest)]
-
 ## Acknowledgement
 
 Special thanks to the **Robo Tech Valley team** for their support, cooperation, and valuable learning opportunities.
